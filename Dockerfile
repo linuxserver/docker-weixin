@@ -8,7 +8,6 @@ LABEL maintainer="thelamer"
 
 # title
 ENV TITLE=Weixin \
-    NO_FULL=true \
     SELKIES_DESKTOP=true \
     PIXELFLUX_WAYLAND=true
 
